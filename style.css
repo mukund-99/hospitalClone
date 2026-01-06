@@ -1,0 +1,22 @@
+*{
+	padding: 0;
+	margin: 0;
+}
+.placeholder_white input[placeholder]{
+	font-weight: bold;
+	/*background-color: rgba(93, 255, 48, 0.65);*/
+}
+.card_hover_effect{
+	/*display: none;*/
+	margin-top: -67%;
+	/*background-color: black !important;*/
+	position-absolute;
+	background-color: rgba(38, 48, 181, 0.7)!important;
+	color: white !important;
+	/*display: none;*/
+	visibility: hidden;
+	/*height: 98%;*/
+}
+.card_hover:hover + .card_hover_effect{
+	visibility: visible !important;
+}
